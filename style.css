@@ -7,7 +7,7 @@
 }
 
 body {
-  font-family: "Roboto";
+  font-family: "Roboto", sans-serif;
   display: flex;
   flex-direction: column;
 }
@@ -43,7 +43,6 @@ a {
 
 .hero {
   display: flex;
-  /* justify-content: space-evenly; */
   padding: 10px 150px 20px 150px ;
   gap: 20px;
 }
@@ -74,8 +73,9 @@ a {
   color: #E5E7EB;
 }
 
-.left-section button {
-  margin-right: 10px;
+.button {
+  display: flex;
+  gap: 10px;
 }
 
 button {
