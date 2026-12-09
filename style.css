@@ -43,7 +43,7 @@ a {
 
 .hero {
   display: flex;
-  padding: 10px 150px 20px 150px ;
+  padding: 10px 150px 30px 150px;
   gap: 20px;
 }
 
@@ -59,7 +59,6 @@ a {
   text-align: justify;
   margin-bottom: 20px;
 }
-
 
 .right-section {
   flex: 1;
@@ -131,24 +130,25 @@ button {
 
 .character-description {
   font-size: 18px;
-  /* text-align: justify; */
 }
 
 .quote-container {
   background-color: #E5E7EB;
   padding: 100px 150px;
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+  gap: 20px;
 }
 
 .quote {
-  text-align: center;
   font-size: 36px;
   color: #1F2937;
   font-weight: 300;
   font-style: italic;
 }
 
-.person {
-  text-align: right;
+.quote-container .person {
   font-size: 18px;
   font-weight: 700;
 }
@@ -159,12 +159,27 @@ button {
 
 .final-section-container {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
   padding: 50px;
   background-color: #3882F6;
   color: #E5E7EB;
 }
 
+.final-section-container p {
+  font-size: 25px;
+  font-weight: 700;
+}
+
 .final-section-container button {
   border: 2px solid #E5E7EB;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 150px;
+  color: #E5E7EB;
 }
