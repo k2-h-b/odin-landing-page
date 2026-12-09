@@ -43,13 +43,9 @@ a {
 
 .hero {
   display: flex;
-  justify-content: space-evenly;
+  /* justify-content: space-evenly; */
   padding: 10px 150px 20px 150px ;
-  gap: 40px;
-}
-
-.left-section {
-  width: 530px;
+  gap: 20px;
 }
 
 .left-section h1 {
@@ -69,7 +65,7 @@ a {
 .right-section {
   flex: 1;
   display: flex;
-  justify-content: space-around;
+  gap: 20px;
 }
 
 .right-links a,
