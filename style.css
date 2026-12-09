@@ -16,7 +16,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 150px;
+  padding: 10px 160px;
 }
 
 .right-links {
@@ -45,22 +45,41 @@ a {
   display: flex;
   justify-content: space-evenly;
   padding: 10px 150px 20px 150px ;
+  gap: 40px;
 }
 
 .left-section {
-  width: 400px;
+  width: 530px;
 }
 
 .left-section h1 {
   font-size: 48px;
   color: #F9FAF8;
   font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.left-section p {
+  line-height: 1.25;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+
+.right-section {
+  flex: 1;
+  display: flex;
+  justify-content: space-around;
 }
 
 .right-links a,
 .left-section p {
   font-size: 18px;
   color: #E5E7EB;
+}
+
+.left-section button {
+  margin-right: 10px;
 }
 
 button {
@@ -71,6 +90,7 @@ button {
   border-radius: 8px;
   font-size: 17px;
 }
+
 
 .center-container {
   flex: 1;
